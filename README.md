@@ -48,6 +48,8 @@ Make sure your CV file exists in the path you set.
 
 From the repository root:
 
+[directory] is only an example
+
 ```bash
 cd [directory]/AutoEmail_Companies/AutoEmail_Companies
 python internship-auto.py
