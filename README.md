@@ -49,12 +49,6 @@ Make sure your CV file exists in the path you set.
 From the repository root:
 
 ```bash
-cd /home/runner/work/AutoEmail_Companies/AutoEmail_Companies
-python /home/runner/work/AutoEmail_Companies/AutoEmail_Companies/Auto-Email-Companies/internship-auto.py
-```
-
-If your system uses `python3`, run:
-
-```bash
-python3 /home/runner/work/AutoEmail_Companies/AutoEmail_Companies/Auto-Email-Companies/internship-auto.py
+cd [directory]/AutoEmail_Companies/AutoEmail_Companies
+python internship-auto.py
 ```
